@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAEEZYA STORE - Apple iPhone</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #f0f0f0, #d6e4f0);
+      color: #333;
+    }
+    header {
+      background: #000;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+      font-size: 28px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 30px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+      padding: 20px;
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    .card img {
+      width: 100%;
+      max-height: 200px;
+      object-fit: contain;
+      margin-bottom: 15px;
+    }
+    .card h3 {
+      margin: 10px 0;
+      font-size: 20px;
+      color: #222;
+    }
+    .card p {
+      font-size: 14px;
+      color: #555;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 15px;
+      background: #007aff;
+      color: #fff;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+    .btn:hover {
+      background: #005bb5;
+    }
+    footer {
+      background: #000;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+    /* Formulir */
+    .form-section {
+      background: #fff;
+      margin: 30px;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .form-section h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    input, select, textarea {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    button {
+      padding: 12px;
+      background: #28a745;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    button:hover {
+      background: #1e7e34;
+    }
+  </style>
+</head>
+<body>
+  <header>FAEEZYA STORE - Apple iPhone</header>
+
+  <div class="container">
+    <!-- iPhone 11 -->
+    <div class="card">
+      <img src="c:\Users\hevi3\Downloads\IP11.jpg" alt="iPhone 11">
+      <h3>iPhone 11</h3>
+      <p>Varian: Standar, Pro, Pro Max</p>
+      <a href="#form" class="btn">Pesan Sekarang</a>
+    </div>
+
+    <!-- iPhone 12 -->
+    <div class="card">
+      <img src="c:\Users\hevi3\Downloads\IP12.jpg" alt="iPhone 12">
+      <h3>iPhone 12</h3>
+      <p>Varian: Standar, Pro, Pro Max</p>
+      <a href="#form" class="btn">Pesan Sekarang</a>
+    </div>
+
+    <!-- iPhone 13 -->
+    <div class="card">
+      <img src="c:\Users\hevi3\Downloads\Apple_iphone13_colors_geo_09142021_big.jpg.large_2x.jpg" alt="iPhone 13">
+      <h3>iPhone 13</h3>
+      <p>Varian: Standar, Pro, Pro Max</p>
+      <a href="#form" class="btn">Pesan Sekarang</a>
+    </div>
+
+    <!-- iPhone 14 -->
+    <div class="card">
+      <img src="c:\Users\hevi3\Downloads\IP14.jpg" alt="iPhone 14">
+      <h3>iPhone 14</h3>
+      <p>Varian: Standar, Pro, Pro Max</p>
+      <a href="#form" class="btn">Pesan Sekarang</a>
+    </div>
+
+    <!-- iPhone 15 -->
+    <div class="card">
+      <img src="c:\Users\hevi3\Downloads\OIP.webp" alt="iPhone 15">
+      <h3>iPhone 15</h3>
+      <p>Varian: Standar, Pro, Pro Max</p>
+      <a href="#form" class="btn">Pesan Sekarang</a>
+    </div>
+  </div>
+
+  <!-- Formulir Pemesanan -->
+  <div class="form-section" id="form">
+    <h2>Formulir Pemesanan</h2>
+    <form onsubmit="sendToWhatsApp(event)">
+      <input type="text" id="nama" placeholder="Nama Lengkap" required>
+      <input type="email" id="email" placeholder="Email" required>
+      <select id="tipe" required>
+        <option value="">Pilih Tipe iPhone</option>
+        <option>iPhone 11</option>
+        <option>iPhone 11 Pro</option>
+        <option>iPhone 11 Pro Max</option>
+        <option>iPhone 12</option>
+        <option>iPhone 12 Pro</option>
+        <option>iPhone 12 Pro Max</option>
+        <option>iPhone 13</option>
+        <option>iPhone 13 Pro</option>
+        <option>iPhone 13 Pro Max</option>
+        <option>iPhone 14</option>
+        <option>iPhone 14 Pro</option>
+        <option>iPhone 14 Pro Max</option>
+        <option>iPhone 15</option>
+        <option>iPhone 15 Pro</option>
+        <option>iPhone 15 Pro Max</option>
+      </select>
+      <textarea id="catatan" placeholder="Catatan tambahan (opsional)"></textarea>
+      <button type="submit">Kirim ke WhatsApp</button>
+    </form>
+  </div>
+
+  <footer>
+    © 2026 FAEEZYA STORE | Premium Apple Reseller
+  </footer>
+
+  <script>
+    function sendToWhatsApp(event) {
+      event.preventDefault();
+      const nama = document.getElementById("nama").value;
+      const email = document.getElementById("email").value;
+      const tipe = document.getElementById("tipe").value;
+      const catatan = document.getElementById("catatan").value;
+
+      const pesan = `Halo, saya ${nama} (${email}). Saya ingin memesan ${tipe}. Catatan: ${catatan}`;
+      const url = `https://wa.me/6289528310283?text=${encodeURIComponent(pesan)}`;
+      window.open(url, "_blank");
+    }
+  </script>
+</body>
+</html>
